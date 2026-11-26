@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevPaul · Free, open-source apps & tools</title>
+  <meta name="description" content="Free, open-source apps, tools and gadgets by DevPaul, including apps for Anbernic RG35XX retro handhelds.">
+  <meta property="og:title" content="DevPaul · Free, open-source apps & tools">
+  <meta property="og:description" content="World-band radio, audiobooks, manga, FTP and more for Anbernic RG35XX handhelds. Free and open source.">
+  <meta property="og:image" content="img/sdr.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">▶</span> DevPaul
+    </a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a class="btn btn-small btn-kofi" href="https://ko-fi.com/devpaul21" target="_blank" rel="noopener">☕ Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Free · Open source · Made for fun</p>
+      <h1>I make devices do more<br>than they were built for.</h1>
+      <p class="lead">Apps, tools and gadgets, free to download and open source on GitHub.
+        Right now I'm making apps for retro handhelds, and more projects are coming.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">See the projects</a>
+        <a class="btn btn-ghost" href="https://github.com/DevPaulTan" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Retro handheld apps</h2>
+        <p>For the <strong>Anbernic RG35XX Plus</strong> (stock firmware). Other RG35XX-family devices may work.</p>
+      </div>
+
+      <!-- Featured: SDR -->
+      <article class="card card-featured">
+        <div class="shot">
+          <img src="img/sdr.png" alt="RG35xx SDR showing a frequency display, spectrum and waterfall" width="640" height="480" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">📻 Radio</span>
+          <h3>RG35xx SDR</h3>
+          <p>Turns your handheld into a pocket world-band radio. Tune into public KiwiSDR and OpenWebRX receivers around the world over Wi-Fi.</p>
+          <ul class="features">
+            <li>AM, SSB, CW, FM (stereo on supported receivers)</li>
+            <li>Spectrum and waterfall, auto station scan</li>
+            <li>Morse and SSTV picture decoders</li>
+            <li>Live speech-to-text captions, song recognition</li>
+            <li>Bluetooth audio, sleep timer, world clock</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/DevPaulTan/RG35xxSDR/releases/latest" target="_blank" rel="noopener">⬇ Download</a>
+            <a class="btn btn-ghost" href="https://github.com/DevPaulTan/RG35xxSDR" target="_blank" rel="noopener">Source</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="grid">
+        <article class="card">
+          <div class="shot">
+            <img src="img/casiosync.png" alt="CasioSync showing a clock display while sending the JJY time signal" width="640" height="480" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">⏰ Clocks</span>
+            <h3>CasioSync</h3>
+            <p>Sets radio-controlled clocks and watches (Casio Wave Ceptor and others) anywhere in the world by sending the Japanese JJY time signal through the speaker or earphones.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://github.com/DevPaulTan/CasioSync/releases/latest" target="_blank" rel="noopener">⬇ Download</a>
+              <a class="btn btn-ghost" href="https://github.com/DevPaulTan/CasioSync" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot shot-icon icon-books" aria-hidden="true"><span>🎧</span></div>
+          <div class="card-body">
+            <span class="tag">🎧 Audio</span>
+            <h3>Audiobooks</h3>
+            <p>Audiobookshelf client and offline player. Progress syncs with the server and your phone. Also plays your own m4b, mp3 and other files, with chapters and captions.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://github.com/DevPaulTan/AudioBook/releases/latest" target="_blank" rel="noopener">⬇ Download</a>
+              <a class="btn btn-ghost" href="https://github.com/DevPaulTan/AudioBook" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot shot-icon icon-manga" aria-hidden="true"><span>📖</span></div>
+          <div class="card-body">
+            <span class="tag">📖 Reading</span>
+            <h3>Manga Reader</h3>
+            <p>Read manga from MangaDex with a library, history and offline downloads. Portrait mode, webtoon scrolling and right-to-left reading.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://github.com/DevPaulTan/MangaReader/releases/latest" target="_blank" rel="noopener">⬇ Download</a>
+              <a class="btn btn-ghost" href="https://github.com/DevPaulTan/MangaReader" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot shot-icon icon-files" aria-hidden="true"><span>📁</span></div>
+          <div class="card-body">
+            <span class="tag">📁 Utility</span>
+            <h3>Files + FTP</h3>
+            <p>Two-pane file manager with a built-in FTP server. Copy games, music and books from your PC or phone over Wi-Fi, without pulling out the SD card.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://github.com/DevPaulTan/FilebrowserWithFTP/releases/latest" target="_blank" rel="noopener">⬇ Download</a>
+              <a class="btn btn-ghost" href="https://github.com/DevPaulTan/FilebrowserWithFTP" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="howto">
+        <h3>How to install</h3>
+        <ol>
+          <li>Click <strong>Download</strong>, then under <strong>Assets</strong> download the <code>.zip</code> file.</li>
+          <li>Unzip it. Inside is an <code>APPS</code> folder.</li>
+          <li>Copy everything inside <code>APPS</code> into <code>Roms/APPS</code> on your SD card.</li>
+          <li>Start the app from <strong>App Center</strong> on your device.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-inner">
+      <div>
+        <h2>About</h2>
+        <p>Hi, I'm Paul, a hobby developer who loves making devices do more than they were designed for.
+          Everything here is free and open source. If something I built helped you or made your day more fun,
+          you can buy me a coffee. Tips go into test hardware and the time to fix bugs and build new features.</p>
+        <p class="muted">Found a bug or have an idea? Open an issue on the app's GitHub page.</p>
+      </div>
+      <div class="support-box">
+        <p class="support-title">Enjoying the apps?</p>
+        <a class="btn btn-kofi btn-big" href="https://ko-fi.com/devpaul21" target="_blank" rel="noopener">☕ Buy me a coffee on Ko-fi</a>
+        <a class="btn btn-ghost" href="https://github.com/DevPaulTan" target="_blank" rel="noopener">Follow on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>© 2026 DevPaul · Apps are MIT licensed.</p>
+    <p class="muted">Not affiliated with Anbernic, MangaDex, Audiobookshelf or Casio. All trademarks belong to their owners.</p>
+  </div>
+</footer>
+
+</body>
+</html>
