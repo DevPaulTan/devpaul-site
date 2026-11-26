@@ -10,6 +10,8 @@
   <meta property="og:image" content="img/sdr.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <!-- Visitor stats: GoatCounter (no cookies). Own visits are skipped after opening the site once with #toggle-goatcounter -->
+  <script data-goatcounter="https://devpaul-labs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -162,8 +164,21 @@
   <div class="wrap">
     <p>© 2026 DevPaul · Apps are MIT licensed.</p>
     <p class="muted">Not affiliated with Anbernic, MangaDex, Audiobookshelf or Casio. All trademarks belong to their owners.</p>
+    <p id="visits" class="visits" hidden></p>
   </div>
 </footer>
+
+<script>
+  // Public visit counter (total for the whole site). Stays hidden if GoatCounter isn't reachable.
+  fetch('https://devpaul-labs.goatcounter.com/counter/TOTAL.json')
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => {
+      const el = document.getElementById('visits');
+      el.textContent = '👀 ' + d.count + ' visits';
+      el.hidden = false;
+    })
+    .catch(() => {});
+</script>
 
 </body>
 </html>

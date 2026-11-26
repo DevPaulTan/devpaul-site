@@ -152,6 +152,11 @@ h3 { margin: 0 0 8px; font-size: 1.3rem; }
 /* ---------- footer ---------- */
 .foot { padding: 28px 0 40px; border-top: 1px solid var(--line); font-size: .9rem; }
 .foot p { margin: 4px 0; }
+.visits {
+  display: inline-block; margin-top: 10px !important;
+  font-family: var(--mono); font-size: .85rem; color: var(--accent);
+  border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px;
+}
 
 /* ---------- responsive ---------- */
 @media (max-width: 820px) {
